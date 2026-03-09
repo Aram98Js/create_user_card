@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.userBlock{
+    width: 250px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: solid;
+}
+
+h3{
+    text-align: center;
+}
+
+img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.deleteButton{
+    width: 150px;
+    height: 50px;
+    background-color: #f00;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.likeButton{
+    width: 150px;
+    height: 50px;
+    background-color: #0f0;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.addUser{
+    width: 150px;
+    height: 50px;
+    background-color: rgb(53, 57, 53);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.likedBtn{
+    opacity: 0.6;
+    pointer-events: none;
+
+
+}
